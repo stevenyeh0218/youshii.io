@@ -22,6 +22,6 @@ $(".project-btn").click(function () {
 });
 
 // exprience按鈕滑動到指定區
-$(".exprience-btn").click(function () {
-	scrollToSection(".exprience");
+$(".experience-btn").click(function () {
+	scrollToSection(".experience");
 });
