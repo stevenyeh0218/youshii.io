@@ -1083,24 +1083,24 @@ body .mb-24 {
   color: var(--dark-brown);
 }
 
-.exprience {
+.experience {
   margin-top: 2.75rem;
 }
 
-.exprience > h1 {
+.experience > h1 {
   color: var(--dark-blue);
   font-size: 3rem;
   font-weight: bold;
   margin-bottom: 1.5rem;
 }
 
-.exprience .cardGroup {
+.experience .cardGroup {
   position: relative;
   display: grid;
   gap: 1.5rem;
 }
 
-.exprience .cardGroup .card {
+.experience .cardGroup .card {
   display: grid;
   grid-auto-flow: unset;
   grid-template-columns: repeat(2, auto) 1fr;
@@ -1110,25 +1110,25 @@ body .mb-24 {
 }
 
 @media (max-width: 480px) {
-  .exprience .cardGroup .card {
+  .experience .cardGroup .card {
     gap: unset;
   }
 }
 
-.exprience .cardGroup .card .date {
+.experience .cardGroup .card .date {
   font-size: 1.125rem;
   font-weight: bold;
   color: var(--dark-blue);
 }
 
 @media (max-width: 480px) {
-  .exprience .cardGroup .card .date {
+  .experience .cardGroup .card .date {
     grid-column: 2;
     place-self: start;
   }
 }
 
-.exprience .cardGroup .card .stone {
+.experience .cardGroup .card .stone {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -1145,29 +1145,29 @@ body .mb-24 {
 }
 
 @media (max-width: 480px) {
-  .exprience .cardGroup .card .stone {
+  .experience .cardGroup .card .stone {
     grid-column: 1;
   }
 }
 
-.exprience .cardGroup .card > article {
+.experience .cardGroup .card > article {
   place-self: baseline;
 }
 
-.exprience .cardGroup .card > article > h3 {
+.experience .cardGroup .card > article > h3 {
   font-size: 1.25rem;
   font-weight: bold;
   margin-bottom: 0.5rem;
 }
 
-.exprience .cardGroup .card > article .item {
+.experience .cardGroup .card > article .item {
   position: relative;
   padding-left: 20px;
   font-size: 1.125rem;
   font-weight: 300;
 }
 
-.exprience .cardGroup .card > article .item::before {
+.experience .cardGroup .card > article .item::before {
   content: "•";
   position: absolute;
   left: 0;
@@ -1175,7 +1175,7 @@ body .mb-24 {
   font-size: 1.2rem;
 }
 
-.exprience .cardGroup::after {
+.experience .cardGroup::after {
   content: "";
   position: absolute;
   width: 8px;
@@ -1196,12 +1196,12 @@ body .mb-24 {
   transition: all 0.3s ease;
 }
 
-.exprience .cardGroup::after:hover {
+.experience .cardGroup::after:hover {
   background: rgba(255, 255, 255, 0.8);
 }
 
 @media (max-width: 480px) {
-  .exprience .cardGroup::after {
+  .experience .cardGroup::after {
     left: 18px;
   }
 }
